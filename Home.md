@@ -1,1 +1,1 @@
-Welcome to the adl-workbench wiki!
+![ADL tools project logo](http://www.openehr.org/svn/ref_impl_eiffel/TRUNK/apps/adl_workbench/doc/web/images/openehr_adl_workbench_logo.png)
