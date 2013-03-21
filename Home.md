@@ -7,4 +7,4 @@ Most users will simply want to download binaries. You can do that most easily by
 ## Building from source
 The tools and libraries in this repository are all written in Eiffel 7 (GPL) which can be found [here](http://www.eiffel.com/downloads/eiffelstudio.html). 
 
-For developers who want to build from source, instructions for installing Eiffel on Linux are [here](http://docs.eiffel.com/book/eiffelstudio/eiffelstudio-linux); Mac OSX [here] (http://docs.eiffel.com/book/eiffelstudio/eiffelstudio-mac-os-x).
+For developers who want to build from source, instructions for installing Eiffel on Linux are [here](http://docs.eiffel.com/book/eiffelstudio/eiffelstudio-linux); Mac OS X [here] (http://dev.eiffel.com/EiffelOnMac).
