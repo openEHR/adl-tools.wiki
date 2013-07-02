@@ -13,21 +13,17 @@ Windows source build is pretty painless, as follows:
 Install [EiffelStudio](http://www.eiffel.com/downloads/eiffelstudio.html) Windows version.
 
 In your openEHR work directory, e.g. .../openEHR, clone the Git repos adl-tools (this repo), adl-archetypes and reference-models with:
-'''
-git clone https://github.com/openEHR/adl-tools.git 
-git clone https://github.com/openEHR/adl-archetypes.git
-git clone https://github.com/openEHR/reference-models.git
-'''
+    git clone https://github.com/openEHR/adl-tools.git 
+    git clone https://github.com/openEHR/adl-archetypes.git
+    git clone https://github.com/openEHR/reference-models.git
 
 Also clone the wolandscat/EOMF libraries, which contain BMM (Basic Meta-Model) and ODIN (like JSON but smarter):
-'''
-git clone https://github.com/wolandscat/EOMF.git
-'''
+    git clone https://github.com/wolandscat/EOMF.git
+
 
 Lastly, if you are going to build installers for a platform(s) and upload them to the openEHR@Github, then you need to clone the downloads repo:
-'''
-git clone https://github.com/openEHR/downloads.git
-'''
+    git clone https://github.com/openEHR/downloads.git
+
 
 You should end up with:
 '''
