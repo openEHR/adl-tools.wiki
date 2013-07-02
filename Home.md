@@ -7,11 +7,9 @@ Most users will simply want to download binaries. You can do that most easily by
 ## Building from source
 The tools and libraries in this repository are all written in Eiffel 7. The Eiffel compiler / IDE (GPL) can be found [here](http://www.eiffel.com/downloads/eiffelstudio.html). 
 
-Below are instructions for how to set up a full source development, build and package-building environment on each platform.
+### Git repo setup
 
-### Windows
-
-Install [EiffelStudio](http://www.eiffel.com/downloads/eiffelstudio.html) Windows version.
+You need to clone various Git repos to do any building. The instructions are the same for all platforms (obviously you can use GUI tools on each platform as well).
 
 In your openEHR work directory, e.g. .../openEHR, clone the Git repos adl-tools (this repo), adl-archetypes and reference-models with:
     git clone https://github.com/openEHR/adl-tools.git 
@@ -37,7 +35,15 @@ You should end up with:
 
 Define the system environment variable EOMF (i.e. %EOMF% in Windows-speak, $EOMF in linux/unix-speak) to point to the directory .../openEHR/EOMF.
 
+
+### Build from Source - all platforms
+
+Below are instructions for how to set up the source development environment. This is essentially the same on all platforms.
+
+Install [EiffelStudio](http://www.eiffel.com/downloads/eiffelstudio.html) Windows / Linux / Mac OSX version as appropriate.
+
 #### Building in the EiffelStudio IDE
+
 Go on, you know you want to! This is for people who might want to look at the code, debug etc. Note that all the ADL/AOM validation and flattening algorithms are in the code, so this could be useful if you want to port code to Java, other languages.
 
 1. Start EiffelStudio
@@ -45,33 +51,14 @@ Go on, you know you want to! This is for people who might want to look at the co
 3. Project > Compile (F7)
 4. Execution > Run  (F5)
 
-The above is a 'workbench' build for debugging. You can also build the 'finalised' version using Project > Finalize (ctrl+shift+F7). This generates a self-standing optimised .exe, which you can run with Project > Run finalized system. This build is the same as you get by doing a distribution build.
+The above is a 'workbench' build for debugging. You can also build the 'finalised' version using Project > Finalize (ctrl+shift+F7). This generates a self-standing optimised binary, which you can run with Project > Run finalized system. This build is the same as you get by doing a distribution build.
 
-#### Distribution build & package
-Using this method, you can do a batch build of one or more apps, and also build the installer package. To do this, you need to install a few things:
+## Full Distribution Package-building environment on each platform
 
-1. Python: There are various ways to do this; I install things like Python under cygwin, but you can just do a [normal windows install](http://www.python.org/getit/) as well. 
-1. SCons builder (make replacement): [SCons](http://www.scons.org/download.php)
-1. NSIS (Windows .msi/.exe installer builder): [NSIS](http://nsis.sourceforge.net/Download)
+This part is OS-specific, and enables you to build a full installer package for whichever OS you are working on.
 
-Now, to build just the adl_workbench application...
+1. [Windows] ()
+2. Linux
+3. Mac OSX
 
-1. start a command shell window in the .../openEHR directory
-2. type 
-
-
-    scons downloads/windows/adl_workbench
-
-
-This assumes SCons, Python and NSIS are in your path. If not, you could use a script like the following in the .../openEHR directory:
-
-    set path=%path%;c:\cygwin\bin;c:\program files\nsis
-    set PLATFORM=win32
-    scons ..\downloads\windows\adl_workbench
-
-If everything went well, there should be a new .exe package installer at ...\openehr\downloads\windows\adl_workbench\ADLWorkbenchInstall.exe
-
-### Linux
-
-### Mac OSX
 For developers who want to build from source, instructions for installing Eiffel on Linux are [here](http://docs.eiffel.com/book/eiffelstudio/eiffelstudio-linux); Mac OS X [here] (http://dev.eiffel.com/EiffelOnMac).
