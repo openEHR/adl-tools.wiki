@@ -53,7 +53,7 @@ Go on, you know you want to! This is for people who might want to look at the co
 
 The above is a 'workbench' build for debugging. You can also build the 'finalised' version using Project > Finalize (ctrl+shift+F7). This generates a self-standing optimised binary, which you can run with Project > Run finalized system. This build is the same as you get by doing a distribution build.
 
-## Full Distribution Package-building environment on each platform
+## Building Distribution Packages
 
 This part is OS-specific, and enables you to build a full installer package for whichever OS you are working on.
 
