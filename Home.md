@@ -18,22 +18,21 @@ In your openEHR work directory, e.g. .../openEHR, clone the Git repos adl-tools 
     git clone https://github.com/openEHR/reference-models.git
 
 Also clone the wolandscat/EOMF libraries, which contain BMM (Basic Meta-Model) and ODIN (like JSON but smarter):
+
     git clone https://github.com/wolandscat/EOMF.git
 
-
 Lastly, if you are going to build installers for a platform(s) and upload them to the openEHR@Github, then you need to clone the downloads repo:
+
     git clone https://github.com/openEHR/downloads.git
 
-
 You should end up with:
-'''
-openEHR/
-    adl-tools/
-    adl-archetypes/
-    reference-models/
-    EOMF/
-    downloads/
-'''
+
+    openEHR/
+        adl-tools/
+        adl-archetypes/
+        reference-models/
+        EOMF/
+        downloads/
 
 Define the system environment variable EOMF (i.e. %EOMF% in Windows-speak, $EOMF in linux/unix-speak) to point to the directory .../openEHR/EOMF.
 
@@ -58,16 +57,15 @@ Now, to build just the adl_workbench application...
 
 1. start a command shell window in the .../openEHR directory
 2. type 
-'''
-scons downloads/windows/adl_workbench
-'''
+
+    scons downloads/windows/adl_workbench
+
 
 This assumes SCons, Python and NSIS are in your path. If not, you could use a script like the following in the .../openEHR directory:
-'''
-set path=%path%;c:\cygwin\bin;c:\program files\nsis
-set PLATFORM=win32
-scons ..\downloads\windows\adl_workbench
-'''
+
+    set path=%path%;c:\cygwin\bin;c:\program files\nsis
+    set PLATFORM=win32
+    scons ..\downloads\windows\adl_workbench
 
 ### Linux
 
