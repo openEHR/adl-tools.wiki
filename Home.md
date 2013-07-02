@@ -7,8 +7,9 @@ Most users will simply want to download binaries. You can do that most easily by
 ## Building from source
 The tools and libraries in this repository are all written in Eiffel 7. The Eiffel compiler / IDE (GPL) can be found [here](http://www.eiffel.com/downloads/eiffelstudio.html). 
 
+Below are instructions for how to set up a full source development, build and package-building environment on each platform.
+
 ### Windows
-Windows source build is pretty painless, as follows:
 
 Install [EiffelStudio](http://www.eiffel.com/downloads/eiffelstudio.html) Windows version.
 
