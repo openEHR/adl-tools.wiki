@@ -1,3 +1,13 @@
+## Pre-requisites
+
+### SCons (make replacement)
+
+In Ubuntu or other Debian based systems it is enough to run 
+
+    sudo apt-get install scons
+
+If you are running another distribution, download the scons-XYZ.tar.gz package [here](http://www.scons.org/download.php). [SCons tutorial](http://scons.org/wiki/SconsTutorial1).
+
 ## Basic setup
 
 [Set up for EiffelStudio] (http://docs.eiffel.com/book/eiffelstudio/eiffelstudio-linux)
@@ -7,4 +17,3 @@ The Linux version of ADL Workbench requires GTK+ 2.4.0 or above. You can check b
     pkg-config --modversion gtk+-2.0 
 
 The command should succeed and the version number of GTK+ should appear. If it is not 2.4.0 or above then you need to install GTK+ 2.4.0.
-
