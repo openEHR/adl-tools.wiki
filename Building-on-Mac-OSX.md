@@ -1,0 +1,1 @@
+[Mac installation setup] (http://www.openehr.org/downloads/ADLworkbench/installation_notes)
