@@ -2,11 +2,13 @@
 
 #### SCons (make replacement)
 
-In Ubuntu or other Debian based systems it is enough to run 
+In Ubuntu or other Debian based systems just do this to obtain SCons 
 
     sudo apt-get install scons
 
-If you are running another distribution, download the scons-XYZ.tar.gz package [here](http://www.scons.org/download.php). [SCons tutorial](http://scons.org/wiki/SconsTutorial1).
+This will also cause any pre-requisitces like Python to be downloaded if you don't already have them.
+
+If you are running another distribution, download the scons-XYZ.tar.gz package [here](http://www.scons.org/download.php). [SCons tutorial](http://scons.org/wiki/SconsTutorial1). 
 
 ### Basic setup
 
