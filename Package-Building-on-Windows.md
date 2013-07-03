@@ -13,9 +13,7 @@ Now, to build just the adl_workbench application...
 1. start a command shell window in the .../openEHR directory
 2. type 
 
-
-    scons downloads/windows/adl_workbench
-
+        scons downloads/windows/adl_workbench
 
 This assumes SCons, Python and NSIS are in your path. If not, you could use a script like the following in the .../openEHR directory:
 
