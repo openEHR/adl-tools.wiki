@@ -1,6 +1,6 @@
-## Pre-requisites
+### Pre-requisites
 
-### SCons (make replacement)
+#### SCons (make replacement)
 
 In Ubuntu or other Debian based systems it is enough to run 
 
@@ -8,7 +8,7 @@ In Ubuntu or other Debian based systems it is enough to run
 
 If you are running another distribution, download the scons-XYZ.tar.gz package [here](http://www.scons.org/download.php). [SCons tutorial](http://scons.org/wiki/SconsTutorial1).
 
-## Basic setup
+### Basic setup
 
 [Set up for EiffelStudio] (http://docs.eiffel.com/book/eiffelstudio/eiffelstudio-linux)
 
