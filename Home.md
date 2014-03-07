@@ -39,7 +39,7 @@ Define the system environment variable EOMF (i.e. %EOMF% in Windows-speak, $EOMF
 
 Below are instructions for how to set up the source development environment. This is essentially the same on all platforms.
 
-Install [EiffelStudio](http://www.eiffel.com/downloads/eiffelstudio.html) Windows / Linux / Mac OSX version as appropriate.
+Install [EiffelStudio](http://www2.eiffel.com/download/download_info.aspx?id=eiffelstudio&info=false&mirrors=eiffelstudio) Windows / Linux / Mac OSX version as appropriate.
 
 #### Building in the EiffelStudio IDE
 
