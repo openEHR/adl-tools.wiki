@@ -11,6 +11,7 @@ The tools and libraries in this repository are all written in Eiffel 7. The Eiff
 You need to clone various Git repos to do any building. The instructions are the same for all platforms (obviously you can use GUI tools on each platform as well).
 
 In your openEHR work directory, e.g. .../openEHR, clone the Git repos adl-tools (this repo), adl-archetypes and reference-models with:
+
     git clone https://github.com/openEHR/adl-tools.git 
     git clone https://github.com/openEHR/adl-archetypes.git
     git clone https://github.com/openEHR/reference-models.git
