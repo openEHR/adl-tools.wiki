@@ -19,9 +19,9 @@ Also clone the wolandscat/EOMF libraries, which contain BMM (Basic Meta-Model) a
 
     git clone https://github.com/wolandscat/EOMF.git
 
-Lastly, if you are going to build installers for a platform(s) and upload them to the openEHR@Github, then you need to clone the downloads repo:
+Then clone the ISO8601 library into a directory such as .../EiffelHub/iso8601/library:
 
-    git clone https://github.com/openEHR/downloads.git
+    git clone https://github.com/eiffelhub/iso8601
 
 You should end up with:
 
@@ -30,10 +30,11 @@ You should end up with:
         adl-archetypes/
         reference-models/
         EOMF/
-        downloads/
+    EiffelHub/
+        library/
+            iso8601/
 
-Define the system environment variable EOMF (i.e. %EOMF% in Windows-speak, $EOMF in linux/unix-speak) to point to the directory .../openEHR/EOMF.
-
+Now define the system environment variable: EOMF (i.e. %EOMF% in Windows-speak, $EOMF in linux/unix-speak) to point to the directory .../openEHR/EOMF, and EIFFEL_HUB to point to .../EiffelHub
 
 ### Build from Source - all platforms
 
