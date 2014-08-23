@@ -18,7 +18,7 @@ When a user first installs this new version of the tool, the following screen is
 
 The three rows correspond to 2 openEHR and one CIMI repositories. Any of these repositories can be 'installed' by hitting the install link, which will result in the following dialog:
 
-![repository install dialog](wiki/repositories_screen_install.png)
+[[repositories_screen_install.png]]
 
 There are two possibilities here:
 
@@ -27,19 +27,19 @@ There are two possibilities here:
 
 Doing either with the 'adl-archetypes' reference repository enables the archetype libraries to be read in and used. They are shown on the repository dialog as follows:
 
-![repository dialog](wiki/repositories_screen_installed.png)
+[[repositories_screen_installed.png]]
 
 You can add a completely new repository as well, by using the 'Browse' button at the bottom of the dialog. If you choose a directory that is not already set up as an Archetype repository, the workbench will create the necessary control files for you, and save them. The result of doing this looks as follows:
 
-![repository dialog add new](wiki/repositories_add_new.png)
+[[repositories_add_new.png]]
 
 Hitting the icon in the 'edit' column results in the text editor being launched, and you can edit the new repository meta-data, e.g.:
 
-![repository dialog add new](wiki/repositories_add_new_edit.png)
+[[repositories_add_new_edit.png]]
 
 When you save and quit the editor, you will see the new repository details updated in the main dialog:
 
-![repository dialog add new](wiki/repositories_add_new_edited.png)
+[[repositories_add_new_edited.png]]
 
 The next step in this add-new case is to define some libraries below the repository root point. All you are doing in fact is asking the tool to create _repo_lib.idx control files. You can do this in two ways:
 
@@ -48,11 +48,11 @@ The next step in this add-new case is to define some libraries below the reposit
 
 These options are available on right click on the new repository node:
 
-![repository dialog add new library](wiki/repositories_add_new_lib.png)
+[[repositories_add_new_lib.png]]
 
 Choosing either of these will result in a library row being added to the repository dialog view:
 
-![repository dialog new library added](wiki/repositories_new_lib_added.png)
+[[repositories_new_lib_added.png]]
 
 Once repositories and libraries have been set up as desired, the repository dialog can be dismissed, and the library selector can be used as in previous versions to select the desired repository. The effect of the repository setup activities causes just the repository root directories to be recorded in the .cfg file (you can see this via Tools > Options > Edit file).
 
