@@ -5,7 +5,7 @@ Most users will simply want to download binaries. You can do that most easily by
 
 ## News
 
-[beta 11 changes]()
+23 Aug 2014 - [beta 11 changes](https://github.com/openEHR/adl-tools/wiki/Beta-11-changes)
 
 ## Building from source
 
