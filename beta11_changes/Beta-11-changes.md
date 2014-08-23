@@ -16,7 +16,7 @@ When a user first installs this new version of the tool, the following screen is
 [[Initial repository configuration dialog|repositories_screen_1.png]]
 
 When a user first installs this new version of the tool, the following screen is seen:
-![Initial repository configuration dialog](wiki/repositories_screen_1.png)
+![Initial repository configuration dialog](repositories_screen_1.png)
 
 The three rows correspond to 2 openEHR and one CIMI repositories. Any of these repositories can be 'installed' by hitting the install link, which will result in the following dialog:
 
