@@ -13,7 +13,7 @@ Other changes to this version include a number of UI usability fixes, described 
 ## Repository and Library Configuration
 
 When a user first installs this new version of the tool, the following screen is seen:
-![Initial repository configuration dialog](wiki/repositories_screen_1.png)
+![Initial repository configuration dialog][[wiki|repositories_screen_1.png]]
 
 When a user first installs this new version of the tool, the following screen is seen:
 ![Initial repository configuration dialog](wiki/repositories_screen_1.png)
