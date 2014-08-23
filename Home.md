@@ -3,6 +3,7 @@ The ADL tools project contains the core libraries for the ADL 1.5 compiler, and 
 
 Most users will simply want to download binaries. You can do that most easily by referring to the [ADL Workbench home page] (http://www.openehr.org/downloads/ADLworkbench/home).
 
+## Building from source
 [Building from source] (https://github.com/openEHR/adl-tools/wiki/Building-from-source)
-
+[Building distribution packages] (https://github.com/openEHR/adl-tools/wiki/Building-Distribution-Packages)
 
