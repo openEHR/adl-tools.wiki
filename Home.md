@@ -5,11 +5,11 @@ Most users will simply want to download binaries. You can do that most easily by
 
 ## News
 
-23 Aug 2014 - [beta 11 changes](beta11_changes/Beta-11-changes)
+23 Aug 2014 - [beta 11 changes](wiki/Beta-11-changes)
 
 ## Building from source
 
-[Building from source] (wiki/building_source/Building-from-source)
+[Building from source] (wiki/Building-from-source)
 
-[Building distribution packages] (wiki/building_source/Building-Distribution-Packages)
+[Building distribution packages] (wiki/Building-Distribution-Packages)
 
