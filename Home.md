@@ -5,6 +5,8 @@ Most users will simply want to download binaries. You can do that most easily by
 
 ## News
 
+28 Oct 2014 - New flattener algorithm
+14 Oct 2014 - source lib location iso8601 changed
 23 Aug 2014 - [beta 11 changes](wiki/Beta-11-changes)
 
 ## Building from source
