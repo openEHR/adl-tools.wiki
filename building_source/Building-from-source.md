@@ -6,17 +6,18 @@ You need to clone various Git repos to do any building. The instructions are the
 
 In your openEHR work directory, e.g. .../openEHR, clone the Git repos adl-tools (this repo), adl-archetypes and reference-models with:
 
-    git clone https://github.com/openEHR/adl-tools.git 
-    git clone https://github.com/openEHR/adl-archetypes.git
-    git clone https://github.com/openEHR/reference-models.git
+    $ git clone https://github.com/openEHR/adl-tools.git 
+    $ git clone https://github.com/openEHR/adl-archetypes.git
+    $ git clone https://github.com/openEHR/reference-models.git
+    $ git clone https://github.com/openEHR/terminology.git
 
 Also clone the wolandscat/EOMF libraries, which contain BMM (Basic Meta-Model) and ODIN (like JSON but smarter):
 
-    git clone https://github.com/wolandscat/EOMF.git
+    $ git clone https://github.com/wolandscat/EOMF.git
 
-Then clone the ISO8601 library into a directory such as .../EiffelHub/iso8601/library:
+Then clone the iso8601 library into a directory such as .../EiffelHub/:
 
-    git clone https://github.com/eiffelhub/iso8601
+    $ git clone https://github.com/eiffelhub/iso8601
 
 You should end up with:
 
@@ -24,12 +25,15 @@ You should end up with:
         adl-tools/
         adl-archetypes/
         reference-models/
+        terminology/
         EOMF/
     EiffelHub/
-        library/
-            iso8601/
+        iso8601/
 
-Now define the system environment variable: EOMF (i.e. %EOMF% in Windows-speak, $EOMF in linux/unix-speak) to point to the directory .../openEHR/EOMF, and EIFFEL_HUB to point to .../EiffelHub
+Now define system environment variables: 
+
+    EOMF = .../openEHR/EOMF      # wherever you put EOMF/
+    EIFFEL_HUB = .../EiffelHub   # wherever you put EiffelHub/
 
 ## Build from Source - all platforms
 
