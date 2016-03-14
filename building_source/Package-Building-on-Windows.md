@@ -23,14 +23,14 @@ This assumes SCons, Python and NSIS are in your path. If not, you could use a sc
     set PLATFORM=win32
     scons ..\downloads\windows\adl_workbench
 
-If everything went well, there should be a new .exe package installer at ...\openehr\downloads\windows\adl_workbench\ADLWorkbenchInstall.exe
+If everything went well, there should be a new .exe package installer at `...\openehr\downloads\windows\adl_workbench\ADLWorkbenchInstall.exe`
 
 ## The build scripts
 
 The build scripts are as follows:
 
-* .../openEHR/adl-tools/SConstruct - the master SCons build script. This builds apps in a standard way on all platform, then decides based on which platform it is running on, which package installer to invoke.
-* Windows package installer (NSIS) script is at ...\openEHR\adl-tools\apps\adl_workbench\install\windows\ADL_Workbench
-* OSX installer is created as an archive of a directory structure at ...\openEHR\adl-tools\apps\adl_workbench\install\mac_osx
+* `.../openEHR/adl-tools/SConstruct` - the master SCons build script. This builds apps in a standard way on all platform, then decides based on which platform it is running on, which package installer to invoke.
+* Windows package installer (NSIS) script is at `...\openEHR\adl-tools\apps\adl_workbench\install\windows\ADL_Workbench`
+* OSX installer is created as an archive of a directory structure at `...\openEHR\adl-tools\apps\adl_workbench\install\mac_osx`
 
 
