@@ -26,13 +26,13 @@ You should end up with:
         adl-archetypes/
         reference-models/
         terminology/
-        EOMF/
+    EOMF/
     EiffelHub/
         iso8601/
 
 Now define system environment variables: 
 
-    EOMF = .../openEHR/EOMF      # wherever you put EOMF/
+    EOMF = .../EOMF      # wherever you put EOMF/
     EIFFEL_HUB = .../EiffelHub   # wherever you put EiffelHub/
 
 ## Build from Source - all platforms
