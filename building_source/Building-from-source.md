@@ -15,7 +15,7 @@ Also clone the wolandscat/EOMF libraries, which contain BMM (Basic Meta-Model) a
 
     $ git clone https://github.com/wolandscat/EOMF.git
 
-Then clone the iso8601 library into a directory such as .../EiffelHub/:
+Then clone the iso8601 and error_message libraries into a directory such as .../EiffelHub/:
 
     $ git clone https://github.com/eiffelhub/iso8601
     $ git clone https://github.com/eiffelhub/error_message
