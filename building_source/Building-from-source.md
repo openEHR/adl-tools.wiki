@@ -18,6 +18,7 @@ Also clone the wolandscat/EOMF libraries, which contain BMM (Basic Meta-Model) a
 Then clone the iso8601 library into a directory such as .../EiffelHub/:
 
     $ git clone https://github.com/eiffelhub/iso8601
+    $ git clone https://github.com/eiffelhub/error_message
 
 You should end up with:
 
@@ -29,6 +30,7 @@ You should end up with:
     EOMF/
     EiffelHub/
         iso8601/
+        error_message/
 
 Now define system environment variables: 
 
