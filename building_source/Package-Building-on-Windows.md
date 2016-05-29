@@ -16,7 +16,7 @@ The script `adl-tools/build_installer.bat` provides and example of how to do thi
 
 ## Building
 
-1. start a command shell window in the .../openEHR/ad-tools directory, e.g. by doing Shift-Right-click on that folder in the Windows Explorer.
+1. start a command shell window in the `.../openEHR/ad-tools` directory, e.g. by doing Shift-Right-click on that folder in the Windows Explorer.
 2. run `build_installer.bat` or if the environment is set by other means, just do:
 
         scons downloads/windows/adl_workbench
