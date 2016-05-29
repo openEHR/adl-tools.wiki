@@ -2,7 +2,7 @@ Below are instructions for how to set up a package-building environment for OSX.
 
 ## Machine setup
 
-Ideally the build environment will be on a dedicated machine. Building is preformed by running scripts that are in the adl-tools repository area. The various openEHR git repositories described in the [building from source](wiki/Building from source) section should be cloned.
+Ideally the build environment will be on a dedicated machine. Building is preformed by running scripts that are in the adl-tools repository area. The various openEHR git repositories described in the [building from source](wiki/Building-from-source) section should be cloned.
 
 [Install Eiffel Studio on Mac] (http://dev.eiffel.com/EiffelOnMac)
 
