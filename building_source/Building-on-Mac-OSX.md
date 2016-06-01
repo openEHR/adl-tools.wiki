@@ -19,9 +19,9 @@ For building to proceed, Python and SCons must be findable. Normally they will b
 2. if the environment needs to be set, run the shell script described above to do this.
 3. start the scons build:
 
-        scons downloads/windows/adl_workbench
+        scons downloads/mac_osx/adl_workbench
 
-If everything went well, there should be a new package installer at `.../openehr/downloads/windows/adl_workbench/ADLWorkbenchInstall`
+If everything went well, there should be a new package installer at `.../openehr/downloads/mac_osx/adl_workbench/ADLWorkbenchInstall`
 
 ## The build scripts
 
