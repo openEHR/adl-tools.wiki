@@ -19,19 +19,19 @@ Note: The python and scons command-line tools must be on the PATH in your termin
 
 Note:  This assumes you have an "openEHR" directory containing all the necessary git repositories.  If you've put this directory somewhere else you'll have to adjust the paths accordingly.
 
-1. open a shell  in ~/openEHR/ad-tools
+1. open a shell  in openEHR/ad-tools
 2. if the environment needs to be set up (PATH and other Eiffel Studio variables...) run the shell script you've created to do this
 3. run the scons build:
 
         scons downloads/mac_osx/adl_workbench
 
-If everything went well there should be a new package installer at ~/openEHR/adl-tools/openehr/downloads/mac_osx/adl_workbench/ADLWorkbenchInstall
+If everything went well there should be a new package installer at openEHR/adl-tools/openehr/downloads/mac_osx/adl_workbench/ADLWorkbenchInstall
 
 ## The build scripts
 
 The build scripts are as follows:
 
-* ~/openEHR/adl-tools/SConstruct - This is the master SCons build script. This tells SCons to build apps in a standard way on all platforms and then decides which installer to invoke based on the platform it is running on.
+* openEHR/adl-tools/SConstruct - This is the master SCons build script. This tells SCons to build apps in a standard way on all platforms and then decides which installer to invoke based on the platform it is running on.
 
 ## Mac user installation 
 [detailed notes] (http://www.openehr.org/downloads/ADLworkbench/installation_notes)
