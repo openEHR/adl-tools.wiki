@@ -29,9 +29,5 @@ If everything went well there should be a new package installer at openEHR/adl-t
 
 ## The build scripts
 
-The build scripts are as follows:
-
 * openEHR/adl-tools/SConstruct - This is the master SCons build script. This tells SCons to build apps in a standard way on all platforms and then decides which installer to invoke based on the platform it is running on.
 
-## Mac user installation 
-[detailed notes] (http://www.openehr.org/downloads/ADLworkbench/installation_notes)
