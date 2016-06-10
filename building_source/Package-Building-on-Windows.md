@@ -7,7 +7,7 @@ Ideally the build environment will be on a dedicated machine. Building is prefor
 ## Pre-requisites
 
 1. Python 2.x: install a 2.x version of Python for Windows. This is likely to be [Python 2.7 from python.org](https://www.python.org/downloads/windows/). 
-1. SCons builder (make tool): [SCons](http://www.scons.org/download.php). This is a Python script and installs into the Python install area.
+1. SCons builder (make tool): [SCons](http://www.scons.org/). This is a Python script and installs into the Python install area.
 1. NSIS (Windows .msi/.exe installer builder): [NSIS](http://nsis.sourceforge.net/Download)
 
 For building to proceed, Python, SCons and NSIS must be findable. This is normally done by creating a .bat file to add their locations to the PATH, or else by permanently adding the paths to the system PATH via the control panel.
