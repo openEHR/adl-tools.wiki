@@ -9,11 +9,11 @@ Ideally the build environment will be on a dedicated machine. Building is prefor
 1. Python 2.x:  Make sure a 2.x version of Python is installed. 
 2. [SCons] (http://www.scons.org/) built tool:  Python script... installs into the Python install area.
 
+Note: The python and scons command-line tools must be on the PATH in your terminal. Typically they will be installed in a location already on the user PATH.  If not, create a shell script to add their locations to the PATH.
+
 ## Install Eiffel Studio on Mac OSX
 
 1. [Eiffel Studio] (http://dev.eiffel.com/EiffelOnMac)
-
-Note: The python and scons command-line tools must be on the PATH in your terminal. Typically they will be installed in a location already on the user PATH.  If not, create a shell script to add their locations to the PATH.
 
 ## Building
 
