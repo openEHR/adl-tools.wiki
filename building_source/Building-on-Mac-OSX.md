@@ -7,7 +7,7 @@ Ideally the build environment will be on a dedicated machine. Building is prefor
 ## Pre-requisites
 
 1. Python 2.x:  Make sure a 2.x version of Python is installed. 
-2. [SCons] (http://www.scons.org/) built tool:  Python script... installs into the Python install area.
+2. [SCons] (http://www.scons.org/) build tool:  Python script... installs into the Python install area.
 
 Note: The python and scons command-line tools must be on the PATH in your terminal. Typically they will be installed in a location already on the user PATH.  If not, create a shell script to add their locations to the PATH.
 
@@ -17,11 +17,11 @@ Note: The python and scons command-line tools must be on the PATH in your termin
 
 ## Building
 
-Note:  This assumes you have an "openEHR" directory containing all the necessary git repositories.  If you've put this directory somewhere else you'll have to adjust the paths accordingly.
+Note:  This assumes you have an "openEHR" directory containing all the required git repositories.  If you've named this directory something else you'll have to adjust the paths accordingly.
 
-1. open a shell  in openEHR/ad-tools
-2. if the environment needs to be set up (PATH and other Eiffel Studio variables...) run the shell script you've created to do this
-3. run the scons build:
+1. open a shell (Terminal.app) and cd into openEHR/ad-tools
+2. if the environment needs to be set up (PATH and/or other Eiffel Studio variables...) run the shell script you've created to do this
+3. run the following to begin the build:
 
         scons downloads/mac_osx/adl_workbench
 
