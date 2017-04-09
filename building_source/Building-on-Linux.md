@@ -20,4 +20,4 @@ The command should succeed and the version number of GTK+ should appear. If it i
 
 ### Basic setup
 
-[Set up for EiffelStudio] (http://docs.eiffel.com/book/eiffelstudio/eiffelstudio-linux)
+[Set up for EiffelStudio](http://docs.eiffel.com/book/eiffelstudio/eiffelstudio-linux)
