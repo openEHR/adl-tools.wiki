@@ -8,7 +8,7 @@ In your openEHR work directory, e.g. .../openEHR, clone the Git repos adl-tools 
 
     $ git clone https://github.com/openEHR/adl-tools.git 
     $ git clone https://github.com/openEHR/adl-archetypes.git
-    $ git clone https://github.com/openEHR/reference-models.git
+    $ git clone https://github.com/openEHR/specifications-ITS-BMM.git
     $ git clone https://github.com/openEHR/terminology.git
 
 Also clone the wolandscat/EOMF libraries, which contain BMM (Basic Meta-Model) and ODIN (like JSON but smarter):
@@ -25,7 +25,7 @@ You should end up with:
     openEHR/
         adl-tools/
         adl-archetypes/
-        reference-models/
+        specifications-ITS-BMM/
         terminology/
     EOMF/
     EiffelHub/
