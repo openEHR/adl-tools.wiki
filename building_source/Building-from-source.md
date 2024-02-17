@@ -1,4 +1,12 @@
-The tools and libraries in this repository are all written in Eiffel 15.x. The Eiffel compiler / IDE (GPL) can be found [here](https://www2.eiffel.com/download/) for all major platforms. 
+The tools and libraries in this repository are all written in Eiffel 19.x. The Eiffel compiler / IDE (GPL) can be found [here](https://www2.eiffel.com/download/) for all major platforms.
+
+## 3rd-party Tools setup
+
+### Git
+
+Git is needed by ADL Workbench. On Linux and Mac it will usually be there, or easy to obtain via a typical apt-get or similar command. Look online for how to do this for your platform.
+
+For Windows, use [git for windows](https://gitforwindows.org/).
 
 ## Git repo setup
 
@@ -41,15 +49,19 @@ Now define system environment variables:
 
 Below are instructions for how to set up the source development environment. This is essentially the same on all platforms.
 
-Install [EiffelStudio](http://www2.eiffel.com/download/download_info.aspx?id=eiffelstudio&info=false&mirrors=eiffelstudio) Windows / Linux / Mac OSX version as appropriate.
+Install [EiffelStudio](https://account.eiffel.com/downloads) Windows / Linux / Mac OSX version as appropriate.
 
 ### Building in the EiffelStudio IDE
 
-Go on, you know you want to! This is for people who might want to look at the code, debug etc. Note that all the ADL/AOM validation and flattening algorithms are in the code, so this could be useful if you want to port code to Java, other languages.
+Go on, you know you want to! This is for people who might want to look at the code, debug etc. Note that all the ADL/AOM validation and flattening algorithms are in the code, so this could be useful if you want to port code to Java or other languages.
 
 1. Start EiffelStudio
 2. Open the project .ecf file .../openEHR/adl-tools/apps/adl_workbench/app/adl_workbench.ecf
 3. Project > Compile (F7)
 4. Execution > Run  (F5)
 
-The above is a 'workbench' build for debugging. You can also build the 'finalised' version using Project > Finalize (ctrl+shift+F7). This generates a self-standing optimised binary, which you can run with Project > Run finalized system. This build is the same as you get by doing a distribution build.
+The above is a 'workbench' build, used for development and debugging. You can also build the 'finalised' version using Project > Finalize (ctrl+shift+F7). This generates a self-standing optimised binary, which you can run with Project > Run finalized system. This build is the same as you get by doing a distribution build.
+
+## Using the ADL Workbench
+
+To configure the ADL Workbench and use it, see the online [manual](http://openehr.github.io/adl-tools/adl_workbench_guide.html).
