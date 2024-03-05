@@ -14,25 +14,25 @@ You need to clone various Git repos to do any building. The instructions are the
 
 In your openEHR work directory, e.g. .../openEHR, clone the Git repos adl-tools (this repo), adl-archetypes and reference-models with:
 
-    $ mkdir openEHR  # if it doesn't exist
-    $ cd openEHR
-    $ git clone https://github.com/openEHR/adl-tools.git 
-    $ git clone https://github.com/openEHR/adl-archetypes.git
-    $ git clone https://github.com/openEHR/specifications-ITS-BMM.git
-    $ git clone https://github.com/openEHR/terminology.git
+    mkdir openEHR  # if it doesn't exist
+    cd openEHR
+    git clone https://github.com/openEHR/adl-tools.git 
+    git clone https://github.com/openEHR/adl-archetypes.git
+    git clone https://github.com/openEHR/specifications-ITS-BMM.git
+    git clone https://github.com/openEHR/terminology.git
 
 Also clone the wolandscat/EOMF libraries, which contain BMM (Basic Meta-Model) and ODIN (like JSON but smarter):
 
-    $ cd ..
-    $ mkdir Eiffel
-    $ git clone https://github.com/wolandscat/EOMF.git
+    cd ..
+    mkdir Eiffel
+    git clone https://github.com/wolandscat/EOMF.git
 
 Then clone the iso8601 and error_message libraries into a sub-directory EiffelHub:
 
-    $ mkdir EiffelHub
-    $ cd EiffelHub
-    $ git clone https://github.com/eiffelhub/iso8601
-    $ git clone https://github.com/eiffelhub/error_message
+    mkdir EiffelHub
+    cd EiffelHub
+    git clone https://github.com/eiffelhub/iso8601
+    git clone https://github.com/eiffelhub/error_message
 
 You should end up with:
 
